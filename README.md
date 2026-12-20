@@ -1,8 +1,8 @@
 # One Packet, One Genius Upgrade
 
 [![make.fun](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040.svg)](https://make.fun/competitions/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
-[![rank](https://make.fun/badge/janiyabautista613/packet-upgrade-dec20/rank.svg)](https://make.fun/competitions/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
-[![reward](https://make.fun/badge/janiyabautista613/packet-upgrade-dec20/reward.svg)](https://make.fun/competitions/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
+[![rank](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/janiyabautista613/packet-upgrade-dec20/rank.svg)](https://make.fun/competitions/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
+[![reward](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/janiyabautista613/packet-upgrade-dec20/reward.svg)](https://make.fun/competitions/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
 
 One sentence, 178 characters:
 
